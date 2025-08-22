@@ -6,7 +6,7 @@ Built with Unity.
 ---
 
 ## 🕹 How to Play
-- Drive the fabulaous car with WASD keys
+- Drive the fabulous car with WASD keys
 - Collect the packages (green)
 - Deliver them to the customer (blue)
 - Get a speed buff by driving over the yellow dots
